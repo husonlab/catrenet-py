@@ -1,0 +1,8 @@
+Food: a, b, x
+
+r1 : a + b [x] -> y
+
+Food: c, d, x, z
+
+r2 : c + d [z] {y} -> x + z
+

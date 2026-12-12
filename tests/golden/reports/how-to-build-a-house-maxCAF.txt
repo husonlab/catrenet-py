@@ -1,0 +1,149 @@
+== importance Max RAF
+Food importance: sharp_stone 100%, wood 100%, metal 83%, nails 17%
+Reaction importance: R1 100%, R2 80%, R3 60%, R4 40%, R5 20%
+== importance Max CAF
+Food importance: sharp_stone 100%, wood 100%, metal 83%, nails 17%
+Reaction importance: R1 100%, R2 80%, R3 60%, R4 40%, R5 20%
+== importance Max Pseudo RAF
+Food importance: sharp_stone 100%, wood 100%, metal 83%, nails 17%
+Reaction importance: R1 100%, R2 80%, R3 60%, R4 40%, R5 20%
+== stratification
+
+Stratification of reactions and molecules:
+Rank 0 molecules (food set):
+	nails
+	sharp_stone
+	metal
+	wood
+
+Rank 1 reactions:
+	R1
+	R4
+Rank 1 molecules:
+	handle
+	planks
+
+Rank 2 reactions:
+	R2
+	R3
+	R5
+Rank 2 molecules:
+	hammer
+	panel
+	saw
+
+Rank 3 reactions:
+	R6
+Rank 3 molecules:
+	house
+
+
+Stratification contains 6 reactions, 6 reactants and 6 products
+
+Unused food items: 1
+	sharp_stone
+
+Unmentioned reactions: 0
+== reactionDependency nodes=6 edges=4
+R1 -> R2
+R1 -> R3
+R4 -> R5
+R5 -> R6
+== moleculeDependency nodes=6 edges=5
+handle -> hammer
+handle -> saw
+panel -> house
+planks -> house
+planks -> panel
+== association nodes=6 edges=9
+R1 -> R2
+R1 -> R3
+R2 -> R3
+R2 -> R5
+R2 -> R6
+R3 -> R4
+R3 -> R5
+R4 -> R5
+R5 -> R6
+== reactantAssociation nodes=6 edges=4
+R1 -> R2
+R1 -> R3
+R4 -> R5
+R5 -> R6
+== reactionPrecedence nodes=6 edges=4
+R1 -> R2
+R1 -> R3
+R4 -> R5
+R5 -> R6
+== stratification ReactionsOnly nodes=6 edges=4
+R1 -> R2
+R1 -> R3
+R4 -> R5
+R5 -> R6
+== stratification ReactionsRequiredMolecules nodes=13 edges=12
+R1 -> handle
+R4 -> planks
+R5 -> panel
+handle -> R2
+handle -> R3
+metal -> R2
+metal -> R3
+nails -> R6
+panel -> R6
+planks -> R5
+wood -> R1
+wood -> R4
+== stratification ReactionsAllMolecules nodes=16 edges=15
+R1 -> handle
+R2 -> hammer
+R3 -> saw
+R4 -> planks
+R5 -> panel
+R6 -> house
+handle -> R2
+handle -> R3
+metal -> R2
+metal -> R3
+nails -> R6
+panel -> R6
+planks -> R5
+wood -> R1
+wood -> R4
+== full nodes=17 edges=23
+& -> R5 Catalyst
+R1 -> handle Product
+R2 -> hammer Product
+R3 -> saw Product
+R4 -> planks Product
+R5 -> panel Product
+R6 -> house Product
+hammer -> & Catalyst
+hammer -> R3 Catalyst
+hammer -> R6 Catalyst
+handle -> R2 Reactant
+handle -> R3 Reactant
+metal -> R2 Reactant
+metal -> R3 Reactant
+nails -> R6 Reactant
+panel -> R6 Reactant
+planks -> R5 Reactant
+saw -> & Catalyst
+saw -> R4 Catalyst
+sharp_stone -> R1 Catalyst
+sharp_stone -> R2 Catalyst
+wood -> R1 Reactant
+wood -> R4 Reactant
+== spontaneous
+
+== minRafGeneratingElement hammer
+R1, R2
+== minRafGeneratingElement handle
+R1
+== minRafGeneratingElement house
+R1, R2, R3, R4, R5, R6
+== minRafGeneratingElement panel
+R2, R3, R5, R4, R1
+== minRafGeneratingElement planks
+R1, R4, R2, R3
+== minRafGeneratingElement saw
+R2, R3, R1

@@ -1,0 +1,126 @@
+== importance Max RAF
+Food importance: 0 100%, 10 100%, 1 60%, 11 40%, 01 40%
+Reaction importance: r3 50%, r1 25%, r2 25%, r4 25%
+== importance Max CAF
+Food importance: 0 100%, 1 100%, 10 100%, 11 67%
+Reaction importance: r3 100%, r4 50%
+== importance Max Pseudo RAF
+Food importance: 0 100%, 10 100%, 1 60%, 11 40%, 01 40%
+Reaction importance: r3 50%, r1 25%, r2 25%, r4 25%
+== stratification
+
+Stratification of reactions and molecules:
+Rank 0 molecules (food set):
+	0
+	00
+	11
+	1
+	01
+	10
+
+Rank 1 reactions:
+	r1
+	r3
+	r4
+Rank 1 molecules:
+	100
+	101
+	1110
+
+Rank 2 reactions:
+	r2
+	r5
+Rank 2 molecules:
+	01100
+	11100
+
+
+Stratification contains 5 reactions, 7 reactants and 5 products
+
+Unused food items: 1
+	00
+
+Unmentioned reactions: 0
+== reactionDependency nodes=5 edges=2
+r1 -> r2
+r4 -> r5
+== moleculeDependency nodes=5 edges=2
+100 -> 01100
+1110 -> 11100
+== association nodes=5 edges=5
+r1 -> r2
+r2 -> r1
+r3 -> r4
+r3 -> r5
+r4 -> r5
+== reactantAssociation nodes=5 edges=2
+r1 -> r2
+r4 -> r5
+== reactionPrecedence nodes=5 edges=2
+r1 -> r2
+r4 -> r5
+== stratification ReactionsOnly nodes=5 edges=2
+r1 -> r2
+r4 -> r5
+== stratification ReactionsRequiredMolecules nodes=13 edges=12
+0 -> r1
+0 -> r5
+01 -> r2
+1 -> r3
+10 -> r1
+10 -> r3
+10 -> r4
+100 -> r2
+11 -> r4
+1110 -> r5
+r1 -> 100
+r4 -> 1110
+== stratification ReactionsAllMolecules nodes=16 edges=15
+0 -> r1
+0 -> r5
+01 -> r2
+1 -> r3
+10 -> r1
+10 -> r3
+10 -> r4
+100 -> r2
+11 -> r4
+1110 -> r5
+r1 -> 100
+r2 -> 01100
+r3 -> 101
+r4 -> 1110
+r5 -> 11100
+== full nodes=15 edges=20
+0 -> r1 Reactant
+0 -> r2 Catalyst
+0 -> r3 Catalyst
+0 -> r5 Reactant
+01 -> r2 Reactant
+01100 -> r1 Catalyst
+1 -> r3 Reactant
+10 -> r1 Reactant
+10 -> r3 Reactant
+10 -> r4 Reactant
+100 -> r2 Reactant
+101 -> r4 Catalyst
+101 -> r5 Catalyst
+11 -> r4 Reactant
+1110 -> r5 Reactant
+r1 -> 100 Product
+r2 -> 01100 Product
+r3 -> 101 Product
+r4 -> 1110 Product
+r5 -> 11100 Product
+== spontaneous
+r1
+== minRafGeneratingElement 01100
+r1, r2
+== minRafGeneratingElement 100
+r1, r2
+== minRafGeneratingElement 101
+r3
+== minRafGeneratingElement 1110
+r3, r4
+== minRafGeneratingElement 11100
+r3, r5, r4

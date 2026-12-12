@@ -1,0 +1,72 @@
+== importance Max RAF
+Food importance: 
+Reaction importance: 
+== importance Max CAF
+Food importance: a 100%
+Reaction importance: 
+== importance Max Pseudo RAF
+Food importance: 
+Reaction importance: 
+== stratification
+
+Stratification of reactions and molecules:
+Rank 0 molecules (food set):
+	a
+	b
+	c
+	d
+
+Rank 1 reactions:
+	r1
+	r2
+	r3
+Rank 1 molecules:
+
+
+Stratification contains 3 reactions, 4 reactants and 3 products
+
+Unused food items: 0
+
+Unmentioned reactions: 0
+== reactionDependency nodes=4 edges=0
+== moleculeDependency nodes=0 edges=0
+== association nodes=3 edges=0
+== reactantAssociation nodes=3 edges=0
+== reactionPrecedence nodes=3 edges=0
+== stratification ReactionsOnly nodes=3 edges=0
+== stratification ReactionsRequiredMolecules nodes=7 edges=6
+a -> r1
+a -> r3
+b -> r1
+c -> r2
+c -> r3
+d -> r2
+== stratification ReactionsAllMolecules nodes=10 edges=9
+a -> r1
+a -> r3
+b -> r1
+c -> r2
+c -> r3
+d -> r2
+r1 -> d
+r2 -> a
+r3 -> b
+== full nodes=10 edges=16
+& -> r1 Catalyst
+a -> r1 Reactant
+a -> r2 Catalyst
+a -> r3 Catalyst
+a -> r3 ReactantReversible
+b -> r1 Reactant
+c -> r1 Catalyst
+c -> r2 Reactant
+c -> r3 ReactantReversible
+d -> r1 Catalyst
+d -> r2 Reactant
+e -> & Catalyst
+f -> & Catalyst
+r1 -> d Product
+r2 -> a Product
+r3 -> b ProductReversible
+== spontaneous
+

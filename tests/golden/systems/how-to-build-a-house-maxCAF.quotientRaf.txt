@@ -1,0 +1,2 @@
+Food: hammer, handle, house, metal, nails, panel, planks, saw, sharp_stone, wood
+

@@ -1,0 +1,116 @@
+== importance Max RAF
+Food importance: a 100%, b 100%, c 100%
+Reaction importance: r1 100%, r2 100%, r3 100%
+== importance Max CAF
+Food importance: 
+Reaction importance: 
+== importance Max Pseudo RAF
+Food importance: a 100%, c 100%
+Reaction importance: r1 100%, r2 100%, r3 100%, r5 40%, r6 40%
+== stratification
+
+Stratification of reactions and molecules:
+Rank 0 molecules (food set):
+	a
+	b
+	c
+
+Rank 1 reactions:
+	r1
+	r2
+Rank 1 molecules:
+	d
+	e
+
+Rank 2 reactions:
+	r3
+Rank 2 molecules:
+	f
+
+
+Stratification contains 3 reactions, 4 reactants and 4 products
+
+Unused food items: 0
+
+Unmentioned reactions: 3
+	r4	(missing reactants: h,  missing products: g)
+	r5	(missing reactants: i,  missing products: h)
+	r6	(missing reactants: h,  missing products: i)
+== reactionDependency nodes=6 edges=1
+r2 -> r3
+== moleculeDependency nodes=3 edges=1
+e -> f
+== association nodes=6 edges=9
+r1 -> r3
+r1 -> r6
+r2 -> r1
+r2 -> r3
+r3 -> r1
+r3 -> r2
+r5 -> r4
+r5 -> r6
+r6 -> r5
+== reactantAssociation nodes=6 edges=4
+r2 -> r3
+r5 -> r4
+r5 -> r6
+r6 -> r5
+== reactionPrecedence nodes=6 edges=4
+r2 -> r3
+r5 -> r4
+r5 -> r6
+r6 -> r5
+== stratification ReactionsOnly nodes=3 edges=1
+r2 -> r3
+== stratification ReactionsRequiredMolecules nodes=7 edges=7
+a -> r1
+b -> r1
+b -> r2
+c -> r2
+c -> r3
+e -> r3
+r2 -> e
+== stratification ReactionsAllMolecules nodes=10 edges=10
+a -> r1
+b -> r1
+b -> r2
+c -> r2
+c -> r3
+e -> r3
+r1 -> d
+r2 -> e
+r3 -> b
+r3 -> f
+== full nodes=15 edges=24
+a -> r1 Reactant
+b -> r1 Reactant
+b -> r2 Reactant
+c -> r2 Reactant
+c -> r3 Reactant
+c -> r4 Reactant
+d -> r3 Catalyst
+d -> r6 Catalyst
+e -> r1 Catalyst
+e -> r3 Reactant
+f -> r1 Catalyst
+f -> r2 Catalyst
+g -> r4 Catalyst
+h -> r4 Reactant
+h -> r5 Catalyst
+h -> r6 Reactant
+i -> r5 Reactant
+r1 -> d Product
+r2 -> e Product
+r3 -> b Product
+r3 -> f Product
+r4 -> g Product
+r5 -> h Product
+r6 -> i Product
+== spontaneous
+r2
+== minRafGeneratingElement d
+r1, r2, r3
+== minRafGeneratingElement e
+r1, r2, r3
+== minRafGeneratingElement f
+r1, r2, r3

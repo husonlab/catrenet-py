@@ -1,0 +1,538 @@
+== importance Max RAF
+Food importance: a 100%, b 100%, bb 82%, aa 41%
+Reaction importance: r13 94%, r12 88%, r14 75%, r15 69%, r07 63%, r03 31%, r01 19%, r11 19%, r02 13%, r08 13%, r05 6%, r09 6%, r17 6%
+== importance Max CAF
+Food importance: a 100%, b 100%, bb 82%, aa 41%
+Reaction importance: r13 94%, r12 88%, r14 75%, r15 69%, r07 63%, r03 31%, r01 19%, r11 19%, r02 13%, r08 13%, r05 6%, r09 6%, r17 6%
+== importance Max Pseudo RAF
+Food importance: 
+Reaction importance: r14 38%, r15 19%, r01 6%, r09 6%, r17 6%
+== stratification
+
+Stratification of reactions and molecules:
+Rank 0 molecules (food set):
+	aa
+	bb
+	a
+	b
+
+Rank 1 reactions:
+	r12
+	r13
+	r14
+Rank 1 molecules:
+	ab
+	abb
+	ba
+
+Rank 2 reactions:
+	r03
+	r07
+	r11
+	r15
+	r16
+Rank 2 molecules:
+	aaba
+	abab
+	baa
+	baab
+	bab
+
+Rank 3 reactions:
+	r01
+	r02
+	r05
+	r06
+	r08
+	r10
+Rank 3 molecules:
+	aabaa
+	aabaab
+	baaa
+	baabab
+	baabb
+	babb
+
+Rank 4 reactions:
+	r04
+	r09
+	r17
+Rank 4 molecules:
+	aaaabaa
+	aabaabbb
+	baabbbab
+
+
+Stratification contains 17 reactions, 12 reactants and 17 products
+
+Unused food items: 0
+
+Unmentioned reactions: 0
+== reactionDependency nodes=34 edges=35
+r01[+] -> r01[-]
+r02[+] -> r02[-]
+r02[+] -> r17[+]
+r03[+] -> r02[+]
+r03[+] -> r03[-]
+r03[+] -> r05[+]
+r04[+] -> r04[-]
+r05[+] -> r04[+]
+r05[+] -> r05[-]
+r06[+] -> r06[-]
+r07[+] -> r01[+]
+r07[+] -> r06[+]
+r07[+] -> r07[-]
+r07[+] -> r08[+]
+r08[+] -> r08[-]
+r08[+] -> r09[+]
+r09[+] -> r09[-]
+r10[+] -> r10[-]
+r11[+] -> r06[+]
+r11[+] -> r09[+]
+r11[+] -> r10[+]
+r11[+] -> r11[-]
+r12[+] -> r03[+]
+r12[+] -> r07[+]
+r12[+] -> r11[+]
+r12[+] -> r12[-]
+r12[+] -> r15[+]
+r13[+] -> r02[+]
+r13[+] -> r13[-]
+r13[+] -> r15[+]
+r13[+] -> r16[+]
+r14[+] -> r14[-]
+r15[+] -> r15[-]
+r16[+] -> r16[-]
+r17[+] -> r17[-]
+== moleculeDependency nodes=17 edges=31
+aaba -> aaaabaa
+aaba -> aabaa
+aaba -> aabaab
+aaba -> aabaabbb
+aabaa -> aaaabaa
+aabaab -> aabaabbb
+ab -> aabaab
+ab -> aabaabbb
+ab -> abab
+ab -> baab
+ba -> aaaabaa
+ba -> aaba
+ba -> aabaa
+ba -> aabaab
+ba -> aabaabbb
+ba -> baa
+ba -> baaa
+ba -> baab
+ba -> baabab
+ba -> baabb
+ba -> baabbbab
+ba -> bab
+ba -> babb
+baa -> baaa
+baa -> baabab
+baa -> baabb
+baa -> baabbbab
+baabb -> baabbbab
+bab -> baabab
+bab -> baabbbab
+bab -> babb
+== association nodes=17 edges=92
+r01 -> r02
+r01 -> r05
+r01 -> r06
+r01 -> r07
+r01 -> r08
+r02 -> r03
+r02 -> r04
+r02 -> r05
+r02 -> r12
+r02 -> r13
+r02 -> r14
+r02 -> r15
+r02 -> r16
+r02 -> r17
+r03 -> r02
+r03 -> r04
+r03 -> r05
+r03 -> r06
+r03 -> r07
+r03 -> r11
+r03 -> r12
+r03 -> r15
+r04 -> r05
+r04 -> r06
+r05 -> r02
+r05 -> r03
+r05 -> r04
+r05 -> r06
+r06 -> r01
+r06 -> r05
+r06 -> r07
+r06 -> r08
+r06 -> r09
+r06 -> r10
+r06 -> r11
+r07 -> r01
+r07 -> r03
+r07 -> r05
+r07 -> r06
+r07 -> r08
+r07 -> r11
+r07 -> r12
+r07 -> r15
+r08 -> r01
+r08 -> r05
+r08 -> r06
+r08 -> r07
+r08 -> r09
+r09 -> r06
+r09 -> r08
+r09 -> r10
+r09 -> r11
+r10 -> r06
+r10 -> r09
+r10 -> r11
+r11 -> r03
+r11 -> r06
+r11 -> r07
+r11 -> r09
+r11 -> r10
+r11 -> r12
+r11 -> r15
+r12 -> r03
+r12 -> r06
+r12 -> r07
+r12 -> r11
+r12 -> r15
+r13 -> r02
+r13 -> r12
+r13 -> r14
+r13 -> r15
+r13 -> r16
+r14 -> r09
+r14 -> r15
+r15 -> r02
+r15 -> r03
+r15 -> r06
+r15 -> r07
+r15 -> r11
+r15 -> r12
+r15 -> r13
+r15 -> r14
+r15 -> r16
+r15 -> r17
+r16 -> r02
+r16 -> r12
+r16 -> r13
+r16 -> r14
+r16 -> r15
+r17 -> r01
+r17 -> r02
+r17 -> r16
+== reactantAssociation nodes=17 edges=68
+r01 -> r06
+r01 -> r07
+r01 -> r08
+r02 -> r03
+r02 -> r05
+r02 -> r13
+r02 -> r15
+r02 -> r16
+r02 -> r17
+r03 -> r02
+r03 -> r05
+r03 -> r07
+r03 -> r11
+r03 -> r12
+r03 -> r15
+r04 -> r05
+r05 -> r02
+r05 -> r03
+r05 -> r04
+r06 -> r01
+r06 -> r07
+r06 -> r08
+r06 -> r09
+r06 -> r10
+r06 -> r11
+r07 -> r01
+r07 -> r03
+r07 -> r06
+r07 -> r08
+r07 -> r11
+r07 -> r12
+r07 -> r15
+r08 -> r01
+r08 -> r06
+r08 -> r07
+r08 -> r09
+r09 -> r06
+r09 -> r08
+r09 -> r10
+r09 -> r11
+r10 -> r06
+r10 -> r09
+r10 -> r11
+r11 -> r03
+r11 -> r06
+r11 -> r07
+r11 -> r09
+r11 -> r10
+r11 -> r12
+r11 -> r15
+r12 -> r03
+r12 -> r07
+r12 -> r11
+r12 -> r15
+r13 -> r02
+r13 -> r15
+r13 -> r16
+r15 -> r02
+r15 -> r03
+r15 -> r07
+r15 -> r11
+r15 -> r12
+r15 -> r13
+r15 -> r16
+r16 -> r02
+r16 -> r13
+r16 -> r15
+r17 -> r02
+== reactionPrecedence nodes=17 edges=18
+r02 -> r17
+r03 -> r02
+r03 -> r05
+r05 -> r04
+r07 -> r01
+r07 -> r06
+r07 -> r08
+r08 -> r09
+r11 -> r06
+r11 -> r09
+r11 -> r10
+r12 -> r03
+r12 -> r07
+r12 -> r11
+r12 -> r15
+r13 -> r02
+r13 -> r15
+r13 -> r16
+== stratification ReactionsOnly nodes=17 edges=18
+r02 -> r17
+r03 -> r02
+r03 -> r05
+r05 -> r04
+r07 -> r01
+r07 -> r06
+r07 -> r08
+r08 -> r09
+r11 -> r06
+r11 -> r09
+r11 -> r10
+r12 -> r03
+r12 -> r07
+r12 -> r11
+r12 -> r15
+r13 -> r02
+r13 -> r15
+r13 -> r16
+== stratification ReactionsRequiredMolecules nodes=29 edges=41
+a -> r01
+a -> r05
+a -> r07
+a -> r12
+a -> r13
+a -> r14
+aa -> r03
+aa -> r04
+aaba -> r02
+aaba -> r05
+aabaa -> r04
+aabaab -> r17
+ab -> r02
+ab -> r15
+ab -> r16
+b -> r10
+b -> r11
+b -> r12
+b -> r13
+ba -> r03
+ba -> r07
+ba -> r11
+ba -> r15
+baa -> r01
+baa -> r06
+baa -> r08
+baabb -> r09
+bab -> r06
+bab -> r09
+bab -> r10
+bb -> r08
+bb -> r14
+bb -> r17
+r02 -> aabaab
+r03 -> aaba
+r05 -> aabaa
+r07 -> baa
+r08 -> baabb
+r11 -> bab
+r12 -> ba
+r13 -> ab
+== stratification ReactionsAllMolecules nodes=38 edges=50
+a -> r01
+a -> r05
+a -> r07
+a -> r12
+a -> r13
+a -> r14
+aa -> r03
+aa -> r04
+aaba -> r02
+aaba -> r05
+aabaa -> r04
+aabaab -> r17
+ab -> r02
+ab -> r15
+ab -> r16
+b -> r10
+b -> r11
+b -> r12
+b -> r13
+ba -> r03
+ba -> r07
+ba -> r11
+ba -> r15
+baa -> r01
+baa -> r06
+baa -> r08
+baabb -> r09
+bab -> r06
+bab -> r09
+bab -> r10
+bb -> r08
+bb -> r14
+bb -> r17
+r01 -> baaa
+r02 -> aabaab
+r03 -> aaba
+r04 -> aaaabaa
+r05 -> aabaa
+r06 -> baabab
+r07 -> baa
+r08 -> baabb
+r09 -> baabbbab
+r10 -> babb
+r11 -> bab
+r12 -> ba
+r13 -> ab
+r14 -> abb
+r15 -> baab
+r16 -> abab
+r17 -> aabaabbb
+== full nodes=38 edges=70
+a -> r01 ReactantReversible
+a -> r03 Catalyst
+a -> r05 ReactantReversible
+a -> r07 ReactantReversible
+a -> r12 ReactantReversible
+a -> r13 Catalyst
+a -> r13 ReactantReversible
+a -> r14 ReactantReversible
+aa -> r01 Catalyst
+aa -> r03 ReactantReversible
+aa -> r04 ReactantReversible
+aaba -> r02 ReactantReversible
+aaba -> r04 Catalyst
+aaba -> r05 ReactantReversible
+aabaa -> r04 ReactantReversible
+aabaa -> r06 Catalyst
+aabaab -> r17 ReactantReversible
+aabaabbb -> r01 Catalyst
+aabaabbb -> r16 Catalyst
+ab -> r02 ReactantReversible
+ab -> r12 Catalyst
+ab -> r14 Catalyst
+ab -> r15 ReactantReversible
+ab -> r16 ReactantReversible
+abb -> r09 Catalyst
+abb -> r15 Catalyst
+b -> r08 Catalyst
+b -> r10 ReactantReversible
+b -> r11 ReactantReversible
+b -> r12 ReactantReversible
+b -> r13 ReactantReversible
+b -> r14 Catalyst
+ba -> r03 ReactantReversible
+ba -> r06 Catalyst
+ba -> r07 ReactantReversible
+ba -> r11 ReactantReversible
+ba -> r15 ReactantReversible
+baa -> r01 ReactantReversible
+baa -> r05 Catalyst
+baa -> r06 ReactantReversible
+baa -> r08 ReactantReversible
+baaa -> r02 Catalyst
+baab -> r07 Catalyst
+baab -> r17 Catalyst
+baabb -> r09 ReactantReversible
+baabbbab -> r10 Catalyst
+bab -> r06 ReactantReversible
+bab -> r09 ReactantReversible
+bab -> r10 ReactantReversible
+bb -> r08 ReactantReversible
+bb -> r11 Catalyst
+bb -> r14 ReactantReversible
+bb -> r17 ReactantReversible
+r01 -> baaa ProductReversible
+r02 -> aabaab ProductReversible
+r03 -> aaba ProductReversible
+r04 -> aaaabaa ProductReversible
+r05 -> aabaa ProductReversible
+r06 -> baabab ProductReversible
+r07 -> baa ProductReversible
+r08 -> baabb ProductReversible
+r09 -> baabbbab ProductReversible
+r10 -> babb ProductReversible
+r11 -> bab ProductReversible
+r12 -> ba ProductReversible
+r13 -> ab ProductReversible
+r14 -> abb ProductReversible
+r15 -> baab ProductReversible
+r16 -> abab ProductReversible
+r17 -> aabaabbb ProductReversible
+== spontaneous
+
+== minRafGeneratingElement aaaabaa
+r03, r04, r05, r07, r12, r13, r14, r15
+== minRafGeneratingElement aaba
+r03, r12, r13
+== minRafGeneratingElement aabaa
+r03, r05, r07, r12, r13, r14, r15
+== minRafGeneratingElement aabaab
+r01, r03, r07, r12, r13, r15, r14, r02
+== minRafGeneratingElement aabaabbb
+r01, r03, r07, r12, r13, r15, r17, r14, r02
+== minRafGeneratingElement ab
+r13
+== minRafGeneratingElement abab
+r01, r03, r07, r12, r13, r15, r16, r17, r14, r02
+== minRafGeneratingElement abb
+r14
+== minRafGeneratingElement ba
+r12, r13
+== minRafGeneratingElement baa
+r07, r12, r13, r14, r15
+== minRafGeneratingElement baaa
+r01, r07, r12, r13, r14, r15
+== minRafGeneratingElement baab
+r12, r13, r14, r15
+== minRafGeneratingElement baabab
+r06, r07, r11, r12, r13, r14, r15
+== minRafGeneratingElement baabb
+r07, r08, r12, r13, r14, r15
+== minRafGeneratingElement baabbbab
+r07, r08, r09, r11, r12, r13, r14, r15
+== minRafGeneratingElement bab
+r11, r12, r13
+== minRafGeneratingElement babb
+r07, r08, r09, r11, r12, r13, r14, r15, r10

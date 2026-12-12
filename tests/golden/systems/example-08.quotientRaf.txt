@@ -1,0 +1,2 @@
+Food: a, aa, aaaabaa, aaba, aabaa, aabaab, aabaabbb, ab, abab, abb, b, ba, baa, baaa, baab, baabab, baabb, baabbbab, bab, babb, bb
+

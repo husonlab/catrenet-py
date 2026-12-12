@@ -1,0 +1,119 @@
+== importance Max RAF
+Food importance: f 100%
+Reaction importance: r0 75%, rA1 25%
+== importance Max CAF
+Food importance: f 100%
+Reaction importance: r0 75%, rA1 25%
+== importance Max Pseudo RAF
+Food importance: f 100%
+Reaction importance: r0 75%, rA1 25%
+== stratification
+
+Stratification of reactions and molecules:
+Rank 0 molecules (food set):
+	f
+	g
+
+Rank 1 reactions:
+	r0
+	rX
+Rank 1 molecules:
+	p
+	y
+
+Rank 2 reactions:
+	rA1
+	rB1
+Rank 2 molecules:
+	a
+	b
+
+Rank 3 reactions:
+	rA2
+Rank 3 molecules:
+	c
+
+
+Stratification contains 5 reactions, 3 reactants and 5 products
+
+Unused food items: 1
+	g
+
+Unmentioned reactions: 0
+== reactionDependency nodes=5 edges=3
+r0 -> rA1
+r0 -> rB1
+rA1 -> rA2
+== moleculeDependency nodes=5 edges=4
+a -> c
+p -> a
+p -> b
+p -> c
+== association nodes=5 edges=5
+r0 -> rA1
+r0 -> rB1
+rA1 -> rA2
+rA1 -> rB1
+rB1 -> rA1
+== reactantAssociation nodes=5 edges=3
+r0 -> rA1
+r0 -> rB1
+rA1 -> rA2
+== reactionPrecedence nodes=5 edges=3
+r0 -> rA1
+r0 -> rB1
+rA1 -> rA2
+== stratification ReactionsOnly nodes=5 edges=3
+r0 -> rA1
+r0 -> rB1
+rA1 -> rA2
+== stratification ReactionsRequiredMolecules nodes=9 edges=7
+a -> rA2
+f -> r0
+f -> rX
+p -> rA1
+p -> rB1
+r0 -> p
+rA1 -> a
+== stratification ReactionsAllMolecules nodes=12 edges=10
+a -> rA2
+f -> r0
+f -> rX
+p -> rA1
+p -> rB1
+r0 -> p
+rA1 -> a
+rA2 -> c
+rB1 -> b
+rX -> y
+== full nodes=12 edges=18
+a -> rA2 Reactant
+a -> rB1 Inhibitor
+b -> rA1 Inhibitor
+f -> r0 Catalyst
+f -> r0 Reactant
+f -> rA1 Catalyst
+f -> rA2 Catalyst
+f -> rB1 Catalyst
+f -> rX Catalyst
+f -> rX Reactant
+g -> rX Inhibitor
+p -> rA1 Reactant
+p -> rB1 Reactant
+r0 -> p Product
+rA1 -> a Product
+rA2 -> c Product
+rB1 -> b Product
+rX -> y Product
+== spontaneous
+
+== minRafGeneratingElement a
+rA1, r0
+== minRafGeneratingElement b
+rB1, r0
+== minRafGeneratingElement c
+rA1, rA2, r0
+== minRafGeneratingElement p
+r0
+== minRafGeneratingElement y
+rX

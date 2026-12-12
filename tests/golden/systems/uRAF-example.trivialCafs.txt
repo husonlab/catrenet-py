@@ -1,0 +1,4 @@
+Food: f, g
+
+r0 : f [f] -> p
+rX : f [f] {g} -> y

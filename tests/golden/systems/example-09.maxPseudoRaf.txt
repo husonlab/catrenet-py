@@ -1,0 +1,9 @@
+Food: f6, f1, f2, f3, f4, f5
+
+r1 : f1 + f2 [g] -> a
+r2 : a + f3 [c] -> b
+r3 : b + f4 [a] -> c
+r4 : c + f5 [b] -> a + g
+r5 : b + c [h] -> d
+r6 : e + f6 [b] -> h
+r7 : f5 + h [c] -> e

@@ -1,0 +1,122 @@
+Food: f1, f2
+
+r1 : f2 [f1,p3] => p1
+r2 : p1 [f2] => p2
+r3 : p2 [p1] => p3
+=====
+# comment
+F: a b c
+r1: a + b [c] -> d
+r2: d [a&b, c] {e,f} <-> g
+r3: g [(a,b)&(c,d)] <- h
+=====
+r1: a+b [c] -> c1
+r2: NAD+ + H+ [x] -> NADH
+r3: a+ b [x] => Ca++
+r4: C16:0 + b [C18:1] -> y
+Food: a,b,NAD+,H+,C16:0, x
+=====
+Food:
+  a b
+  c, d
+r1 : a [b] -> e
+Food e2
+r2 : c [d] -> f
+=====
+FoodSet: a, b
+a + b [a] -> c
+c [b] => d
+r1: d -> e
+=====
+r1	a + b -> c	d,e	f g
+r2	c <-> x	a&b
+r3	x -> y
+Food: a b d
+=====
+r1 : 2 a + 3 b [c] -> 2 d
+r2 : 1 + 2 [3] -> 4
+r3 : a + 2 [c] -> d
+r4 : 0 a + b [c] -> d
+Food: a b c 1 2 3
+=====
+Food: a b
+r1 : a [ b | c * d ] -> e
+r2 : a [ ( b , c ) & d ] {  x , y  z } -> e
+r3 : a [] -> f
+r4 : a -> g
+r5 : a [$] -> h
+=====
+F: a b
+F: c
+r1: a [b] -> d
+=====
+r1: a [b] -> d
+r2: d [b] -> e
+F: a b
+=====
+F: a -> b
+r2: b [a] -> c
+Food: a
+=====
+Food: a, b
+r1: a [b -> c
+=====
+Food: a, b
+r1: a [b] -> c
+r1: b [a] -> d
+=====
+Food: a, b
+r1: a [b&&c] -> c
+=====
+Food: a, b
+r1: a [b] -> c -> d
+=====
+Food: a, b
+r1: 2 3 a [b] -> c
+=====
+Food: a, b
+r1: a -> c [b]
+=====
+Food: a, b
+r1: a {x -> c
+=====
+Food: a, b
+Reactions:
+r1: a b [b] -> c d
+  r2 : c [d a] {b} -> e
+r1x: a [b] -> q
+r1 : x [a] => z
+=====
+Food: a, b
+a [b] -> c
+r1: c [b] -> d
+c [d] -> e
+=====
+Food: C16:0 C18:1
+Food: x y
+r1: C16:0 + x [y] -> C16:0x
+=====
+Food: a
+  b
+  c:1 d
+r1: a + b [c:1] -> e
+=====
+# only comments
+
+Food: a
+=====
+r1 : a [b] <=> c
+r2 : c [b] <= d
+Food: a, b, d
+=====
+r1: a + b [c] -> +
+r2: a ++ b [c] -> d+
+r3: a+ +b [c] -> d
+Food: a b c
+=====
+r1: a [b,c d;e] -> f
+Food: a b
+=====
+r1: a [b] {} -> f
+r2: a [ b ] { } -> g
+Food: a b

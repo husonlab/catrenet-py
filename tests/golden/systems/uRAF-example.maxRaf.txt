@@ -1,0 +1,7 @@
+Food: f, g
+
+r0 : f [f] -> p
+rA1 : p [f] {b} -> a
+rA2 : a [f] -> c
+rB1 : p [f] {a} -> b
+rX : f [f] {g} -> y

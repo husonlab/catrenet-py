@@ -1,0 +1,6 @@
+Food: metal, wood, stone
+
+R0 : stone [hammer] -> sharp_stone
+R1 : wood [sharp_stone] -> handle
+R2 : handle + metal [sharp_stone] -> hammer
+

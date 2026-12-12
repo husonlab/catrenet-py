@@ -1,0 +1,127 @@
+== importance Max RAF
+Food importance: a1 17%, b2 17%, a2 17%, b3 17%, a3 17%, a'1 17%, a'3 17%, b'2 17%, a'2 17%, b'1 17%, b1 17%, b'3 17%
+Reaction importance: 
+== importance Max CAF
+Food importance: 
+Reaction importance: 
+== importance Max Pseudo RAF
+Food importance: a1 17%, b2 17%, a2 17%, b3 17%, a3 17%, a'1 17%, a'3 17%, b'2 17%, a'2 17%, b'1 17%, b1 17%, b'3 17%
+Reaction importance: 
+== stratification
+
+Stratification of reactions and molecules:
+Rank 0 molecules (food set):
+	a1
+	b2
+	a2
+	b3
+	a3
+	a'1
+	a'3
+	b'2
+	a'2
+	b'1
+	b1
+	b'3
+
+Rank 1 reactions:
+	r'1
+	r'2
+	r'3
+	r1
+	r2
+	r3
+Rank 1 molecules:
+	c1
+	c2
+	c3
+
+
+Stratification contains 6 reactions, 12 reactants and 3 products
+
+Unused food items: 0
+
+Unmentioned reactions: 0
+== reactionDependency nodes=6 edges=0
+== moleculeDependency nodes=3 edges=0
+== association nodes=6 edges=12
+r'1 -> r'2
+r'1 -> r2
+r'2 -> r'3
+r'2 -> r3
+r'3 -> r'1
+r'3 -> r1
+r1 -> r'2
+r1 -> r2
+r2 -> r'3
+r2 -> r3
+r3 -> r'1
+r3 -> r1
+== reactantAssociation nodes=6 edges=0
+== reactionPrecedence nodes=6 edges=0
+== stratification ReactionsOnly nodes=6 edges=0
+== stratification ReactionsRequiredMolecules nodes=18 edges=12
+a'1 -> r'1
+a'2 -> r'2
+a'3 -> r'3
+a1 -> r1
+a2 -> r2
+a3 -> r3
+b'1 -> r'1
+b'2 -> r'2
+b'3 -> r'3
+b1 -> r1
+b2 -> r2
+b3 -> r3
+== stratification ReactionsAllMolecules nodes=24 edges=18
+a'1 -> r'1
+a'2 -> r'2
+a'3 -> r'3
+a1 -> r1
+a2 -> r2
+a3 -> r3
+b'1 -> r'1
+b'2 -> r'2
+b'3 -> r'3
+b1 -> r1
+b2 -> r2
+b3 -> r3
+r'1 -> c1
+r'2 -> c2
+r'3 -> c3
+r1 -> c1
+r2 -> c2
+r3 -> c3
+== full nodes=21 edges=24
+a'1 -> r'1 Reactant
+a'2 -> r'2 Reactant
+a'3 -> r'3 Reactant
+a1 -> r1 Reactant
+a2 -> r2 Reactant
+a3 -> r3 Reactant
+b'1 -> r'1 Reactant
+b'2 -> r'2 Reactant
+b'3 -> r'3 Reactant
+b1 -> r1 Reactant
+b2 -> r2 Reactant
+b3 -> r3 Reactant
+c1 -> r'2 Catalyst
+c1 -> r2 Catalyst
+c2 -> r'3 Catalyst
+c2 -> r3 Catalyst
+c3 -> r'1 Catalyst
+c3 -> r1 Catalyst
+r'1 -> c1 Product
+r'2 -> c2 Product
+r'3 -> c3 Product
+r1 -> c1 Product
+r2 -> c2 Product
+r3 -> c3 Product
+== spontaneous
+
+== minRafGeneratingElement c1
+r'2, r3, r'1
+== minRafGeneratingElement c2
+r'2, r3, r'1
+== minRafGeneratingElement c3
+r'2, r3, r'1

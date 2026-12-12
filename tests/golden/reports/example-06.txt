@@ -1,0 +1,125 @@
+== importance Max RAF
+Food importance: f 100%
+Reaction importance: r1 33%
+== importance Max CAF
+Food importance: 
+Reaction importance: 
+== importance Max Pseudo RAF
+Food importance: f 100%
+Reaction importance: r1 33%
+== stratification
+
+Stratification of reactions and molecules:
+Rank 0 molecules (food set):
+	f
+
+Rank 1 reactions:
+	r1
+	r2
+	r3
+	r4
+	r5
+	r6
+	r7
+Rank 1 molecules:
+	x1
+	x2
+	x3
+	x4
+	x5
+	x6
+	x7
+
+
+Stratification contains 7 reactions, 1 reactants and 7 products
+
+Unused food items: 0
+
+Unmentioned reactions: 0
+== reactionDependency nodes=7 edges=0
+== moleculeDependency nodes=7 edges=0
+== association nodes=7 edges=12
+r1 -> r2
+r1 -> r3
+r2 -> r4
+r2 -> r5
+r3 -> r6
+r3 -> r7
+r4 -> r6
+r4 -> r7
+r5 -> r4
+r6 -> r7
+r7 -> r4
+r7 -> r5
+== reactantAssociation nodes=7 edges=0
+== reactionPrecedence nodes=7 edges=0
+== stratification ReactionsOnly nodes=7 edges=0
+== stratification ReactionsRequiredMolecules nodes=8 edges=7
+f -> r1
+f -> r2
+f -> r3
+f -> r4
+f -> r5
+f -> r6
+f -> r7
+== stratification ReactionsAllMolecules nodes=15 edges=14
+f -> r1
+f -> r2
+f -> r3
+f -> r4
+f -> r5
+f -> r6
+f -> r7
+r1 -> x1
+r2 -> x2
+r3 -> x3
+r4 -> x4
+r5 -> x5
+r6 -> x6
+r7 -> x7
+== full nodes=15 edges=29
+f -> r1 Reactant
+f -> r2 Reactant
+f -> r3 Reactant
+f -> r4 Reactant
+f -> r5 Reactant
+f -> r6 Reactant
+f -> r7 Reactant
+r1 -> x1 Product
+r2 -> x2 Product
+r3 -> x3 Product
+r4 -> x4 Product
+r5 -> x5 Product
+r6 -> x6 Product
+r7 -> x7 Product
+x1 -> r1 Catalyst
+x1 -> r2 Catalyst
+x1 -> r3 Catalyst
+x2 -> r4 Catalyst
+x2 -> r5 Catalyst
+x3 -> r6 Catalyst
+x3 -> r7 Catalyst
+x4 -> r6 Catalyst
+x4 -> r7 Catalyst
+x5 -> r4 Catalyst
+x5 -> r5 Catalyst
+x6 -> r6 Catalyst
+x6 -> r7 Catalyst
+x7 -> r4 Catalyst
+x7 -> r5 Catalyst
+== spontaneous
+r1
+== minRafGeneratingElement x1
+r1
+== minRafGeneratingElement x2
+r1, r2
+== minRafGeneratingElement x3
+r1, r3
+== minRafGeneratingElement x4
+r4, r5
+== minRafGeneratingElement x5
+r5
+== minRafGeneratingElement x6
+r6
+== minRafGeneratingElement x7
+r7, r6

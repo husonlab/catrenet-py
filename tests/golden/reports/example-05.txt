@@ -1,0 +1,352 @@
+== importance Max RAF
+Food importance: f1 100%, f2 100%
+Reaction importance: 
+== importance Max CAF
+Food importance: 
+Reaction importance: 
+== importance Max Pseudo RAF
+Food importance: f1 100%, f2 100%
+Reaction importance: 
+== stratification
+
+Stratification of reactions and molecules:
+Rank 0 molecules (food set):
+	f1
+	f2
+
+Rank 1 reactions:
+	r11
+	r12
+	r13
+	r14
+	r21
+	r22
+	r23
+	r24
+	r31
+	r32
+	r33
+	r34
+	r41
+	r42
+	r43
+	r44
+Rank 1 molecules:
+	AA
+	AC
+	AG
+	AU
+	CA
+	CC
+	CG
+	CU
+	GA
+	GC
+	GG
+	GU
+	UA
+	UC
+	UG
+	UU
+
+
+Stratification contains 16 reactions, 2 reactants and 16 products
+
+Unused food items: 0
+
+Unmentioned reactions: 0
+== reactionDependency nodes=16 edges=0
+== moleculeDependency nodes=16 edges=0
+== association nodes=16 edges=60
+r11 -> r14
+r11 -> r24
+r11 -> r34
+r11 -> r44
+r12 -> r14
+r12 -> r24
+r12 -> r34
+r12 -> r44
+r13 -> r14
+r13 -> r24
+r13 -> r34
+r13 -> r44
+r14 -> r24
+r14 -> r34
+r14 -> r44
+r21 -> r13
+r21 -> r23
+r21 -> r33
+r21 -> r43
+r22 -> r13
+r22 -> r23
+r22 -> r33
+r22 -> r43
+r23 -> r13
+r23 -> r33
+r23 -> r43
+r24 -> r13
+r24 -> r23
+r24 -> r33
+r24 -> r43
+r31 -> r12
+r31 -> r22
+r31 -> r32
+r31 -> r42
+r32 -> r12
+r32 -> r22
+r32 -> r42
+r33 -> r12
+r33 -> r22
+r33 -> r32
+r33 -> r42
+r34 -> r12
+r34 -> r22
+r34 -> r32
+r34 -> r42
+r41 -> r11
+r41 -> r21
+r41 -> r31
+r42 -> r11
+r42 -> r21
+r42 -> r31
+r42 -> r41
+r43 -> r11
+r43 -> r21
+r43 -> r31
+r43 -> r41
+r44 -> r11
+r44 -> r21
+r44 -> r31
+r44 -> r41
+== reactantAssociation nodes=16 edges=0
+== reactionPrecedence nodes=16 edges=0
+== stratification ReactionsOnly nodes=16 edges=0
+== stratification ReactionsRequiredMolecules nodes=18 edges=32
+f1 -> r11
+f1 -> r12
+f1 -> r13
+f1 -> r14
+f1 -> r21
+f1 -> r22
+f1 -> r23
+f1 -> r24
+f1 -> r31
+f1 -> r32
+f1 -> r33
+f1 -> r34
+f1 -> r41
+f1 -> r42
+f1 -> r43
+f1 -> r44
+f2 -> r11
+f2 -> r12
+f2 -> r13
+f2 -> r14
+f2 -> r21
+f2 -> r22
+f2 -> r23
+f2 -> r24
+f2 -> r31
+f2 -> r32
+f2 -> r33
+f2 -> r34
+f2 -> r41
+f2 -> r42
+f2 -> r43
+f2 -> r44
+== stratification ReactionsAllMolecules nodes=34 edges=48
+f1 -> r11
+f1 -> r12
+f1 -> r13
+f1 -> r14
+f1 -> r21
+f1 -> r22
+f1 -> r23
+f1 -> r24
+f1 -> r31
+f1 -> r32
+f1 -> r33
+f1 -> r34
+f1 -> r41
+f1 -> r42
+f1 -> r43
+f1 -> r44
+f2 -> r11
+f2 -> r12
+f2 -> r13
+f2 -> r14
+f2 -> r21
+f2 -> r22
+f2 -> r23
+f2 -> r24
+f2 -> r31
+f2 -> r32
+f2 -> r33
+f2 -> r34
+f2 -> r41
+f2 -> r42
+f2 -> r43
+f2 -> r44
+r11 -> AA
+r12 -> AC
+r13 -> AG
+r14 -> AU
+r21 -> CA
+r22 -> CC
+r23 -> CG
+r24 -> CU
+r31 -> GA
+r32 -> GC
+r33 -> GG
+r34 -> GU
+r41 -> UA
+r42 -> UC
+r43 -> UG
+r44 -> UU
+== full nodes=34 edges=112
+AA -> r14 Catalyst
+AA -> r24 Catalyst
+AA -> r34 Catalyst
+AA -> r44 Catalyst
+AC -> r14 Catalyst
+AC -> r24 Catalyst
+AC -> r34 Catalyst
+AC -> r44 Catalyst
+AG -> r14 Catalyst
+AG -> r24 Catalyst
+AG -> r34 Catalyst
+AG -> r44 Catalyst
+AU -> r14 Catalyst
+AU -> r24 Catalyst
+AU -> r34 Catalyst
+AU -> r44 Catalyst
+CA -> r13 Catalyst
+CA -> r23 Catalyst
+CA -> r33 Catalyst
+CA -> r43 Catalyst
+CC -> r13 Catalyst
+CC -> r23 Catalyst
+CC -> r33 Catalyst
+CC -> r43 Catalyst
+CG -> r13 Catalyst
+CG -> r23 Catalyst
+CG -> r33 Catalyst
+CG -> r43 Catalyst
+CU -> r13 Catalyst
+CU -> r23 Catalyst
+CU -> r33 Catalyst
+CU -> r43 Catalyst
+GA -> r12 Catalyst
+GA -> r22 Catalyst
+GA -> r32 Catalyst
+GA -> r42 Catalyst
+GC -> r12 Catalyst
+GC -> r22 Catalyst
+GC -> r32 Catalyst
+GC -> r42 Catalyst
+GG -> r12 Catalyst
+GG -> r22 Catalyst
+GG -> r32 Catalyst
+GG -> r42 Catalyst
+GU -> r12 Catalyst
+GU -> r22 Catalyst
+GU -> r32 Catalyst
+GU -> r42 Catalyst
+UA -> r11 Catalyst
+UA -> r21 Catalyst
+UA -> r31 Catalyst
+UA -> r41 Catalyst
+UC -> r11 Catalyst
+UC -> r21 Catalyst
+UC -> r31 Catalyst
+UC -> r41 Catalyst
+UG -> r11 Catalyst
+UG -> r21 Catalyst
+UG -> r31 Catalyst
+UG -> r41 Catalyst
+UU -> r11 Catalyst
+UU -> r21 Catalyst
+UU -> r31 Catalyst
+UU -> r41 Catalyst
+f1 -> r11 Reactant
+f1 -> r12 Reactant
+f1 -> r13 Reactant
+f1 -> r14 Reactant
+f1 -> r21 Reactant
+f1 -> r22 Reactant
+f1 -> r23 Reactant
+f1 -> r24 Reactant
+f1 -> r31 Reactant
+f1 -> r32 Reactant
+f1 -> r33 Reactant
+f1 -> r34 Reactant
+f1 -> r41 Reactant
+f1 -> r42 Reactant
+f1 -> r43 Reactant
+f1 -> r44 Reactant
+f2 -> r11 Reactant
+f2 -> r12 Reactant
+f2 -> r13 Reactant
+f2 -> r14 Reactant
+f2 -> r21 Reactant
+f2 -> r22 Reactant
+f2 -> r23 Reactant
+f2 -> r24 Reactant
+f2 -> r31 Reactant
+f2 -> r32 Reactant
+f2 -> r33 Reactant
+f2 -> r34 Reactant
+f2 -> r41 Reactant
+f2 -> r42 Reactant
+f2 -> r43 Reactant
+f2 -> r44 Reactant
+r11 -> AA Product
+r12 -> AC Product
+r13 -> AG Product
+r14 -> AU Product
+r21 -> CA Product
+r22 -> CC Product
+r23 -> CG Product
+r24 -> CU Product
+r31 -> GA Product
+r32 -> GC Product
+r33 -> GG Product
+r34 -> GU Product
+r41 -> UA Product
+r42 -> UC Product
+r43 -> UG Product
+r44 -> UU Product
+== spontaneous
+
+== minRafGeneratingElement AA
+r11, r41
+== minRafGeneratingElement AC
+r12, r34
+== minRafGeneratingElement AG
+r13, r24
+== minRafGeneratingElement AU
+r14
+== minRafGeneratingElement CA
+r21, r41
+== minRafGeneratingElement CC
+r22, r33
+== minRafGeneratingElement CG
+r23
+== minRafGeneratingElement CU
+r13, r24
+== minRafGeneratingElement GA
+r31, r42
+== minRafGeneratingElement GC
+r32
+== minRafGeneratingElement GG
+r33, r22
+== minRafGeneratingElement GU
+r12, r34
+== minRafGeneratingElement UA
+r41
+== minRafGeneratingElement UC
+r31, r42
+== minRafGeneratingElement UG
+r21, r43
+== minRafGeneratingElement UU
+r14, r44

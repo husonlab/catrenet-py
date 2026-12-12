@@ -1,0 +1,4 @@
+Food: bb, a, b
+
+r13 : a + b [a] <-> ab
+r14 : a + bb [ab,b] <-> abb

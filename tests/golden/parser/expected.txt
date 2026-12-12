@@ -1,0 +1,497 @@
+### case 1
+notation Full UsesEquals
+food f1 f2
+r1 | [f2] | [p1] | f1,p3 | [] | forward | {} | {}
+r2 | [p1] | [p2] | f2 | [] | forward | {} | {}
+r3 | [p2] | [p3] | p1 | [] | forward | {} | {}
+--- Full UsesEquals
+r1 : f2 [f1,p3] => p1
+r2 : p1 [f2] => p2
+r3 : p2 [p1] => p3
+--- Full UsesMinus
+r1 : f2 [f1,p3] -> p1
+r2 : p1 [f2] -> p2
+r3 : p2 [p1] -> p3
+--- Sparse UsesEquals
+r1 : f2 [f1 p3] => p1
+r2 : p1 [f2] => p2
+r3 : p2 [p1] => p3
+--- Sparse UsesMinus
+r1 : f2 [f1 p3] -> p1
+r2 : p1 [f2] -> p2
+r3 : p2 [p1] -> p3
+--- Tabbed UsesEquals
+r1	f2 => p1	f1,p3
+r2	p1 => p2	f2
+r3	p2 => p3	p1
+--- Tabbed UsesMinus
+r1	f2 -> p1	f1,p3
+r2	p1 -> p2	f2
+r3	p2 -> p3	p1
+### case 2
+notation Full UsesMinus
+food a b c
+r1 | [a, b] | [d] | c | [] | forward | {} | {}
+r2 | [d] | [g] | a&b,c | [e, f] | both | {} | {}
+r3 | [g] | [h] | (a,b)&(c,d) | [] | reverse | {} | {}
+--- Full UsesEquals
+r1 : a + b [c] => d
+r2 : d [a&b,c] {e,f} <=> g
+r3 : g [(a,b)&(c,d)] <= h
+--- Full UsesMinus
+r1 : a + b [c] -> d
+r2 : d [a&b,c] {e,f} <-> g
+r3 : g [(a,b)&(c,d)] <- h
+--- Sparse UsesEquals
+r1 : a + b [c] => d
+r2 : d [a&b c] {e f} <=> g
+r3 : g [(a b)&(c d)] <= h
+--- Sparse UsesMinus
+r1 : a + b [c] -> d
+r2 : d [a&b c] {e f} <-> g
+r3 : g [(a b)&(c d)] <- h
+--- Tabbed UsesEquals
+r1	a + b => d	c
+r2	d <=> g	a&b,c	e f
+r3	g <= h	(a,b)&(c,d)
+--- Tabbed UsesMinus
+r1	a + b -> d	c
+r2	d <-> g	a&b,c	e f
+r3	g <- h	(a,b)&(c,d)
+### case 3
+notation Sparse UsesEquals
+food C16:0 H+ NAD+ a b x
+r1 | [a, b] | [c1] | c | [] | forward | {} | {}
+r2 | [H+, NAD+] | [NADH] | x | [] | forward | {} | {}
+r3 | [a+, b] | [Ca++] | x | [] | forward | {} | {}
+r4 | [C16:0, b] | [y] | C18:1 | [] | forward | {} | {}
+--- Full UsesEquals
+r1 : a + b [c] => c1
+r2 : H+ + NAD+ [x] => NADH
+r3 : a+ + b [x] => Ca++
+r4 : C16:0 + b [C18:1] => y
+--- Full UsesMinus
+r1 : a + b [c] -> c1
+r2 : H+ + NAD+ [x] -> NADH
+r3 : a+ + b [x] -> Ca++
+r4 : C16:0 + b [C18:1] -> y
+--- Sparse UsesEquals
+r1 : a + b [c] => c1
+r2 : H+ + NAD+ [x] => NADH
+r3 : a+ + b [x] => Ca++
+r4 : C16:0 + b [C18:1] => y
+--- Sparse UsesMinus
+r1 : a + b [c] -> c1
+r2 : H+ + NAD+ [x] -> NADH
+r3 : a+ + b [x] -> Ca++
+r4 : C16:0 + b [C18:1] -> y
+--- Tabbed UsesEquals
+r1	a + b => c1	c
+r2	H+ + NAD+ => NADH	x
+r3	a+ + b => Ca++	x
+r4	C16:0 + b => y	C18:1
+--- Tabbed UsesMinus
+r1	a + b -> c1	c
+r2	H+ + NAD+ -> NADH	x
+r3	a+ + b -> Ca++	x
+r4	C16:0 + b -> y	C18:1
+### case 4
+notation Full UsesMinus
+food a b c d e2
+r1 | [a] | [e] | b | [] | forward | {} | {}
+r2 | [c] | [f] | d | [] | forward | {} | {}
+--- Full UsesEquals
+r1 : a [b] => e
+r2 : c [d] => f
+--- Full UsesMinus
+r1 : a [b] -> e
+r2 : c [d] -> f
+--- Sparse UsesEquals
+r1 : a [b] => e
+r2 : c [d] => f
+--- Sparse UsesMinus
+r1 : a [b] -> e
+r2 : c [d] -> f
+--- Tabbed UsesEquals
+r1	a => e	b
+r2	c => f	d
+--- Tabbed UsesMinus
+r1	a -> e	b
+r2	c -> f	d
+### case 5
+notation Full UsesEquals
+food a b
+r2 | [a, b] | [c] | a | [] | forward | {} | {}
+r3 | [c] | [d] | b | [] | forward | {} | {}
+r1 | [d] | [e] |  | [] | forward | {} | {}
+--- Full UsesEquals
+r2 : a + b [a] => c
+r3 : c [b] => d
+r1 : d => e
+--- Full UsesMinus
+r2 : a + b [a] -> c
+r3 : c [b] -> d
+r1 : d -> e
+--- Sparse UsesEquals
+r2 : a + b [a] => c
+r3 : c [b] => d
+r1 : d => e
+--- Sparse UsesMinus
+r2 : a + b [a] -> c
+r3 : c [b] -> d
+r1 : d -> e
+--- Tabbed UsesEquals
+r2	a + b => c	a
+r3	c => d	b
+r1	d => e	
+--- Tabbed UsesMinus
+r2	a + b -> c	a
+r3	c -> d	b
+r1	d -> e	
+### case 6
+notation Tabbed UsesMinus
+food a b d
+r1 | [a, b] | [c] | d,e | [f, g] | forward | {} | {}
+r2 | [c] | [x] | a&b | [] | both | {} | {}
+r3 | [x] | [y] |  | [] | forward | {} | {}
+--- Full UsesEquals
+r1 : a + b [d,e] {f,g} => c
+r2 : c [a&b] <=> x
+r3 : x => y
+--- Full UsesMinus
+r1 : a + b [d,e] {f,g} -> c
+r2 : c [a&b] <-> x
+r3 : x -> y
+--- Sparse UsesEquals
+r1 : a + b [d e] {f g} => c
+r2 : c [a&b] <=> x
+r3 : x => y
+--- Sparse UsesMinus
+r1 : a + b [d e] {f g} -> c
+r2 : c [a&b] <-> x
+r3 : x -> y
+--- Tabbed UsesEquals
+r1	a + b => c	d,e	f g
+r2	c <=> x	a&b
+r3	x => y	
+--- Tabbed UsesMinus
+r1	a + b -> c	d,e	f g
+r2	c <-> x	a&b
+r3	x -> y	
+### case 7
+notation Sparse UsesMinus
+food 1 2 3 a b c
+r1 | [a, b] | [d] | c | [] | forward | {a=2, b=3} | {d=2}
+r2 | [1, 2] | [4] | 3 | [] | forward | {} | {}
+r3 | [2, a] | [d] | c | [] | forward | {} | {}
+r4 | [b] | [d] | c | [] | forward | {} | {}
+--- Full UsesEquals
+r1 : a + b [c] => d
+r2 : 1 + 2 [3] => 4
+r3 : 2 + a [c] => d
+r4 : b [c] => d
+--- Full UsesMinus
+r1 : a + b [c] -> d
+r2 : 1 + 2 [3] -> 4
+r3 : 2 + a [c] -> d
+r4 : b [c] -> d
+--- Sparse UsesEquals
+r1 : a + b [c] => d
+r2 : 1 + 2 [3] => 4
+r3 : 2 + a [c] => d
+r4 : b [c] => d
+--- Sparse UsesMinus
+r1 : a + b [c] -> d
+r2 : 1 + 2 [3] -> 4
+r3 : 2 + a [c] -> d
+r4 : b [c] -> d
+--- Tabbed UsesEquals
+r1	a + b => d	c
+r2	1 + 2 => 4	3
+r3	2 + a => d	c
+r4	b => d	c
+--- Tabbed UsesMinus
+r1	a + b -> d	c
+r2	1 + 2 -> 4	3
+r3	2 + a -> d	c
+r4	b -> d	c
+### case 8
+notation Full UsesMinus
+food a b
+r1 | [a] | [e] | b,c&d | [] | forward | {} | {}
+r2 | [a] | [e] | (b,c)&d | [x, y, z] | forward | {} | {}
+r3 | [a] | [f] |  | [] | forward | {} | {}
+r4 | [a] | [g] |  | [] | forward | {} | {}
+r5 | [a] | [h] |  | [] | forward | {} | {}
+--- Full UsesEquals
+r1 : a [b,c&d] => e
+r2 : a [(b,c)&d] {x,y,z} => e
+r3 : a => f
+r4 : a => g
+r5 : a => h
+--- Full UsesMinus
+r1 : a [b,c&d] -> e
+r2 : a [(b,c)&d] {x,y,z} -> e
+r3 : a -> f
+r4 : a -> g
+r5 : a -> h
+--- Sparse UsesEquals
+r1 : a [b c&d] => e
+r2 : a [(b c)&d] {x y z} => e
+r3 : a => f
+r4 : a => g
+r5 : a => h
+--- Sparse UsesMinus
+r1 : a [b c&d] -> e
+r2 : a [(b c)&d] {x y z} -> e
+r3 : a -> f
+r4 : a -> g
+r5 : a -> h
+--- Tabbed UsesEquals
+r1	a => e	b,c&d
+r2	a => e	(b,c)&d	x y z
+r3	a => f	
+r4	a => g	
+r5	a => h	
+--- Tabbed UsesMinus
+r1	a -> e	b,c&d
+r2	a -> e	(b,c)&d	x y z
+r3	a -> f	
+r4	a -> g	
+r5	a -> h	
+### case 9
+notation Sparse UsesMinus
+ERROR Line 2: Can't parse reaction: F: c
+### case 10
+notation Sparse UsesMinus
+food a b
+r1 | [a] | [d] | b | [] | forward | {} | {}
+r2 | [d] | [e] | b | [] | forward | {} | {}
+--- Full UsesEquals
+r1 : a [b] => d
+r2 : d [b] => e
+--- Full UsesMinus
+r1 : a [b] -> d
+r2 : d [b] -> e
+--- Sparse UsesEquals
+r1 : a [b] => d
+r2 : d [b] => e
+--- Sparse UsesMinus
+r1 : a [b] -> d
+r2 : d [b] -> e
+--- Tabbed UsesEquals
+r1	a => d	b
+r2	d => e	b
+--- Tabbed UsesMinus
+r1	a -> d	b
+r2	d -> e	b
+### case 11
+notation Sparse UsesMinus
+food a
+F | [a] | [b] |  | [] | forward | {} | {}
+r2 | [b] | [c] | a | [] | forward | {} | {}
+--- Full UsesEquals
+F : a => b
+r2 : b [a] => c
+--- Full UsesMinus
+F : a -> b
+r2 : b [a] -> c
+--- Sparse UsesEquals
+F : a => b
+r2 : b [a] => c
+--- Sparse UsesMinus
+F : a -> b
+r2 : b [a] -> c
+--- Tabbed UsesEquals
+F	a => b	
+r2	b => c	a
+--- Tabbed UsesMinus
+F	a -> b	
+r2	b -> c	a
+### case 12
+notation Sparse UsesMinus
+ERROR Line 2: Can't parse reaction: r1: a [b => c
+### case 13
+notation Sparse UsesMinus
+ERROR Line 3: Multiple reactions have the same name: r1
+### case 14
+notation Sparse UsesMinus
+ERROR Line 2: Can't parse catalysts of reaction 'r1': name expected at position 3 of 'b&&c'
+### case 15
+notation Sparse UsesMinus
+ERROR Line 2: Can't parse reaction, more than one arrow: r1: a [b] => c => d
+### case 16
+notation Sparse UsesMinus
+ERROR Line 2: Can't distinguish between coefficients and reactant names : 2 3 a
+### case 17
+notation Sparse UsesMinus
+ERROR Line 2: Can't parse reaction, catalysts and inhibitors must be given before the arrow: r1: a => c [b]
+### case 18
+notation Sparse UsesMinus
+ERROR Line 2: Can't parse reaction: r1: a {x => c
+### case 19
+notation Sparse UsesEquals
+ERROR Line 6: Multiple reactions have the same name: r1
+### case 20
+notation Sparse UsesMinus
+food a b
+r2 | [a] | [c] | b | [] | forward | {} | {}
+r1 | [c] | [d] | b | [] | forward | {} | {}
+r3 | [c] | [e] | d | [] | forward | {} | {}
+--- Full UsesEquals
+r2 : a [b] => c
+r1 : c [b] => d
+r3 : c [d] => e
+--- Full UsesMinus
+r2 : a [b] -> c
+r1 : c [b] -> d
+r3 : c [d] -> e
+--- Sparse UsesEquals
+r2 : a [b] => c
+r1 : c [b] => d
+r3 : c [d] => e
+--- Sparse UsesMinus
+r2 : a [b] -> c
+r1 : c [b] -> d
+r3 : c [d] -> e
+--- Tabbed UsesEquals
+r2	a => c	b
+r1	c => d	b
+r3	c => e	d
+--- Tabbed UsesMinus
+r2	a -> c	b
+r1	c -> d	b
+r3	c -> e	d
+### case 21
+notation Sparse UsesMinus
+food C16:0 C18:1 x y
+r1 | [C16:0, x] | [C16:0x] | y | [] | forward | {} | {}
+--- Full UsesEquals
+r1 : C16:0 + x [y] => C16:0x
+--- Full UsesMinus
+r1 : C16:0 + x [y] -> C16:0x
+--- Sparse UsesEquals
+r1 : C16:0 + x [y] => C16:0x
+--- Sparse UsesMinus
+r1 : C16:0 + x [y] -> C16:0x
+--- Tabbed UsesEquals
+r1	C16:0 + x => C16:0x	y
+--- Tabbed UsesMinus
+r1	C16:0 + x -> C16:0x	y
+### case 22
+notation Sparse UsesMinus
+food a b c:1 d
+r1 | [a, b] | [e] | c:1 | [] | forward | {} | {}
+--- Full UsesEquals
+r1 : a + b [c:1] => e
+--- Full UsesMinus
+r1 : a + b [c:1] -> e
+--- Sparse UsesEquals
+r1 : a + b [c:1] => e
+--- Sparse UsesMinus
+r1 : a + b [c:1] -> e
+--- Tabbed UsesEquals
+r1	a + b => e	c:1
+--- Tabbed UsesMinus
+r1	a + b -> e	c:1
+### case 23
+notation null
+food a
+--- Full UsesEquals
+--- Full UsesMinus
+--- Sparse UsesEquals
+--- Sparse UsesMinus
+--- Tabbed UsesEquals
+--- Tabbed UsesMinus
+### case 24
+notation Sparse UsesEquals
+food a b d
+r1 | [a] | [c] | b | [] | both | {} | {}
+r2 | [c] | [d] | b | [] | reverse | {} | {}
+--- Full UsesEquals
+r1 : a [b] <=> c
+r2 : c [b] <= d
+--- Full UsesMinus
+r1 : a [b] <-> c
+r2 : c [b] <- d
+--- Sparse UsesEquals
+r1 : a [b] <=> c
+r2 : c [b] <= d
+--- Sparse UsesMinus
+r1 : a [b] <-> c
+r2 : c [b] <- d
+--- Tabbed UsesEquals
+r1	a <=> c	b
+r2	c <= d	b
+--- Tabbed UsesMinus
+r1	a <-> c	b
+r2	c <- d	b
+### case 25
+notation Sparse UsesMinus
+food a b c
+r1 | [a, b] | [] | c | [] | forward | {} | {}
+r2 | [a, b] | [d+] | c | [] | forward | {} | {}
+r3 | [a+, b] | [d] | c | [] | forward | {} | {}
+--- Full UsesEquals
+r1 : a + b [c] => 
+r2 : a + b [c] => d+
+r3 : a+ + b [c] => d
+--- Full UsesMinus
+r1 : a + b [c] -> 
+r2 : a + b [c] -> d+
+r3 : a+ + b [c] -> d
+--- Sparse UsesEquals
+r1 : a + b [c] => 
+r2 : a + b [c] => d+
+r3 : a+ + b [c] => d
+--- Sparse UsesMinus
+r1 : a + b [c] -> 
+r2 : a + b [c] -> d+
+r3 : a+ + b [c] -> d
+--- Tabbed UsesEquals
+r1	a + b => 	c
+r2	a + b => d+	c
+r3	a+ + b => d	c
+--- Tabbed UsesMinus
+r1	a + b -> 	c
+r2	a + b -> d+	c
+r3	a+ + b -> d	c
+### case 26
+notation Full UsesMinus
+food a b
+r1 | [a] | [f] | b,c,d;e | [] | forward | {} | {}
+--- Full UsesEquals
+r1 : a [b,c,d;e] => f
+--- Full UsesMinus
+r1 : a [b,c,d;e] -> f
+--- Sparse UsesEquals
+r1 : a [b c d;e] => f
+--- Sparse UsesMinus
+r1 : a [b c d;e] -> f
+--- Tabbed UsesEquals
+r1	a => f	b,c,d;e
+--- Tabbed UsesMinus
+r1	a -> f	b,c,d;e
+### case 27
+notation Sparse UsesMinus
+food a b
+r1 | [a] | [f] | b | [] | forward | {} | {}
+r2 | [a] | [g] | b | [] | forward | {} | {}
+--- Full UsesEquals
+r1 : a [b] => f
+r2 : a [b] => g
+--- Full UsesMinus
+r1 : a [b] -> f
+r2 : a [b] -> g
+--- Sparse UsesEquals
+r1 : a [b] => f
+r2 : a [b] => g
+--- Sparse UsesMinus
+r1 : a [b] -> f
+r2 : a [b] -> g
+--- Tabbed UsesEquals
+r1	a => f	b
+r2	a => g	b
+--- Tabbed UsesMinus
+r1	a -> f	b
+r2	a -> g	b

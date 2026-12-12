@@ -1,0 +1,3 @@
+# keep example and expected-result files byte for byte, whatever the line endings
+*.crs -text
+tests/golden/** -text

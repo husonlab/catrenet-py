@@ -1,0 +1,6 @@
+title: catrenet for Python
+description: Algorithms for (auto-)catalytic reaction networks, the Python companion of CatReNet
+remote_theme: just-the-docs/just-the-docs
+
+plugins:
+  - jekyll-remote-theme

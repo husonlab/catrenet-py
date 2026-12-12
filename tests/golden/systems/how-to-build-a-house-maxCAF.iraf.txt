@@ -1,0 +1,4 @@
+Food: sharp_stone, wood
+
+R1 : wood [sharp_stone] -> handle
+

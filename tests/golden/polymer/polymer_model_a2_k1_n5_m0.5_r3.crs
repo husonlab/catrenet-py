@@ -1,0 +1,37 @@
+# Polymer model a=2 k=1 n=5 m=0.5 r=3:
+
+Food: a, b
+
+r011 : aa + ab [bb] <-> aaab
+r018 : aa + aab [baaa] <-> aaaab
+r025 : a + aabb [aba] <-> aaabb
+r044 : aa + bba [baba] <-> aabba
+r054 : ab + b [aab] <-> abb
+r059 : ab [bba] <-> abab
+r070 : ab + aba [bbbb] <-> ababa
+r071 : aba + ba [abaaa] <-> ababa
+r072 : a + abab [abb] <-> ababa
+r076 : abab + b [bbba] <-> ababb
+r077 : a + bba [baaa] <-> abba
+r082 : abb + b [abaaa] <-> abbb
+r083 : a + bbaa [baaab] <-> abbaa
+r096 : ab + bbb [baaba] <-> abbbb
+r097 : abb + bb [b] <-> abbbb
+r104 : b + ba [babba] <-> bab
+r110 : b + baa [abbb] <-> baab
+r119 : aaba + b [aaa] <-> baaba
+r126 : b + baab [abab] <-> baabb
+r130 : abb + b [babab] <-> babb
+r140 : b + baba [bbbab] <-> babab
+r141 : abba + b [aaaba] <-> babba
+r146 : ba + bbb [aabb] <-> babbb
+r157 : ab + bb [babb] <-> bbab
+r163 : b + baab [aaba,bbbaa] <-> bbaab
+r167 : b + baba [abbaa] <-> bbaba
+r174 : b + bbab [abbba] <-> bbabb
+r178 : b + bbb [bbabb] <-> bbbb
+r187 : ab + bbb [bbbbb] <-> bbbab
+r190 : bb + bba [bbab] <-> bbbba
+r195 : bb + bbb [a,bbbb] <-> bbbbb
+
+#EOF

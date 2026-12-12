@@ -1,0 +1,177 @@
+== importance Max RAF
+Food importance: f1 100%, f2 100%, f3 100%, f4 100%, f5 100%
+Reaction importance: r1 100%, r2 100%, r3 100%, r4 100%
+== importance Max CAF
+Food importance: 
+Reaction importance: 
+== importance Max Pseudo RAF
+Food importance: f3 100%, f4 100%, f5 100%, f6 43%, f1 14%, f2 14%
+Reaction importance: r2 100%, r3 100%, r4 100%, r6 33%, r7 33%
+== stratification
+
+Stratification of reactions and molecules:
+Rank 0 molecules (food set):
+	f6
+	f1
+	f2
+	f3
+	f4
+	f5
+
+Rank 1 reactions:
+	r1
+Rank 1 molecules:
+	a
+
+Rank 2 reactions:
+	r2
+Rank 2 molecules:
+	b
+
+Rank 3 reactions:
+	r3
+Rank 3 molecules:
+	c
+
+Rank 4 reactions:
+	r4
+	r5
+Rank 4 molecules:
+	d
+	g
+
+
+Stratification contains 5 reactions, 8 reactants and 5 products
+
+Unused food items: 1
+	f6
+
+Unmentioned reactions: 2
+	r6	(missing reactants: e,  missing products: h)
+	r7	(missing reactants: h,  missing products: e)
+== reactionDependency nodes=7 edges=4
+r1 -> r2
+r2 -> r3
+r3 -> r4
+r3 -> r5
+== moleculeDependency nodes=5 edges=9
+a -> b
+a -> c
+a -> d
+a -> g
+b -> c
+b -> d
+b -> g
+c -> d
+c -> g
+== association nodes=7 edges=16
+r1 -> r2
+r1 -> r3
+r2 -> r3
+r2 -> r4
+r2 -> r5
+r2 -> r6
+r3 -> r2
+r3 -> r4
+r3 -> r5
+r3 -> r7
+r4 -> r1
+r4 -> r2
+r4 -> r3
+r6 -> r5
+r6 -> r7
+r7 -> r6
+== reactantAssociation nodes=7 edges=8
+r1 -> r2
+r2 -> r3
+r2 -> r5
+r3 -> r4
+r3 -> r5
+r4 -> r2
+r6 -> r7
+r7 -> r6
+== reactionPrecedence nodes=7 edges=7
+r1 -> r2
+r2 -> r3
+r2 -> r5
+r3 -> r4
+r3 -> r5
+r6 -> r7
+r7 -> r6
+== stratification ReactionsOnly nodes=5 edges=5
+r1 -> r2
+r2 -> r3
+r2 -> r5
+r3 -> r4
+r3 -> r5
+== stratification ReactionsRequiredMolecules nodes=14 edges=13
+a -> r2
+b -> r3
+b -> r5
+c -> r4
+c -> r5
+f1 -> r1
+f2 -> r1
+f3 -> r2
+f4 -> r3
+f5 -> r4
+r1 -> a
+r2 -> b
+r3 -> c
+== stratification ReactionsAllMolecules nodes=17 edges=16
+a -> r2
+b -> r3
+b -> r5
+c -> r4
+c -> r5
+f1 -> r1
+f2 -> r1
+f3 -> r2
+f4 -> r3
+f5 -> r4
+r1 -> a
+r2 -> b
+r3 -> c
+r4 -> a
+r4 -> g
+r5 -> d
+== full nodes=20 edges=29
+a -> r2 Reactant
+a -> r3 Catalyst
+b -> r3 Reactant
+b -> r4 Catalyst
+b -> r5 Reactant
+b -> r6 Catalyst
+c -> r2 Catalyst
+c -> r4 Reactant
+c -> r5 Reactant
+c -> r7 Catalyst
+e -> r6 Reactant
+f1 -> r1 Reactant
+f2 -> r1 Reactant
+f3 -> r2 Reactant
+f4 -> r3 Reactant
+f5 -> r4 Reactant
+f5 -> r7 Reactant
+f6 -> r6 Reactant
+g -> r1 Catalyst
+h -> r5 Catalyst
+h -> r7 Reactant
+r1 -> a Product
+r2 -> b Product
+r3 -> c Product
+r4 -> a Product
+r4 -> g Product
+r5 -> d Product
+r6 -> h Product
+r7 -> e Product
+== spontaneous
+r1, r2
+== minRafGeneratingElement a
+r1, r2, r3, r4
+== minRafGeneratingElement b
+r1, r2, r3, r4
+== minRafGeneratingElement c
+r1, r2, r3, r4
+== minRafGeneratingElement g
+r1, r2, r3, r4

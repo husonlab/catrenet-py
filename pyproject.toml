@@ -1,0 +1,74 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "catrenet"
+dynamic = ["version"]
+description = "Algorithms for (auto-)catalytic reaction networks: RAFs, CAFs and pseudo-RAFs. The Python companion of the CatReNet program."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Daniel H. Huson" },
+    { name = "Mike A. Steel" },
+]
+keywords = [
+    "autocatalytic sets",
+    "RAF",
+    "CAF",
+    "catalytic reaction system",
+    "origin of life",
+    "systems chemistry",
+    "bioinformatics",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+networkx = ["networkx>=2.6"]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/husonlab/catrenet-py"
+Documentation = "https://husonlab.github.io/catrenet-py"
+Issues = "https://github.com/husonlab/catrenet-py/issues"
+"CatReNet program" = "https://github.com/husonlab/catrenet"
+
+[project.scripts]
+catrenet = "catrenet.cli:main"
+
+[tool.hatch.version]
+path = "src/catrenet/_version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/catrenet"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src",
+    "/tests",
+    "/docs",
+    "/release-notes",
+    "/conda",
+    "/README.md",
+    "/LICENSE",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

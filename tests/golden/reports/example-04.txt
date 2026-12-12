@@ -1,0 +1,163 @@
+== importance Max RAF
+Food importance: f 100%
+Reaction importance: 
+== importance Max CAF
+Food importance: 
+Reaction importance: 
+== importance Max Pseudo RAF
+Food importance: f 100%
+Reaction importance: 
+== stratification
+
+Stratification of reactions and molecules:
+Rank 0 molecules (food set):
+	f
+
+Rank 1 reactions:
+	r1
+	r2
+	r3
+	r4
+	r5
+	r6
+	r7
+	r8
+	r9
+Rank 1 molecules:
+	t1
+	t2
+	t3
+	t4
+	t5
+	t6
+	t7
+	t8
+	t9
+
+
+Stratification contains 9 reactions, 1 reactants and 9 products
+
+Unused food items: 0
+
+Unmentioned reactions: 0
+== reactionDependency nodes=9 edges=0
+== moleculeDependency nodes=9 edges=0
+== association nodes=9 edges=22
+r1 -> r4
+r2 -> r1
+r2 -> r6
+r2 -> r8
+r2 -> r9
+r3 -> r1
+r3 -> r5
+r3 -> r7
+r4 -> r1
+r4 -> r7
+r5 -> r1
+r5 -> r3
+r5 -> r7
+r5 -> r9
+r6 -> r8
+r7 -> r3
+r7 -> r4
+r7 -> r5
+r8 -> r1
+r8 -> r2
+r8 -> r6
+r8 -> r7
+== reactantAssociation nodes=9 edges=0
+== reactionPrecedence nodes=9 edges=0
+== stratification ReactionsOnly nodes=9 edges=0
+== stratification ReactionsRequiredMolecules nodes=10 edges=9
+f -> r1
+f -> r2
+f -> r3
+f -> r4
+f -> r5
+f -> r6
+f -> r7
+f -> r8
+f -> r9
+== stratification ReactionsAllMolecules nodes=19 edges=18
+f -> r1
+f -> r2
+f -> r3
+f -> r4
+f -> r5
+f -> r6
+f -> r7
+f -> r8
+f -> r9
+r1 -> t1
+r2 -> t2
+r3 -> t3
+r4 -> t4
+r5 -> t5
+r6 -> t6
+r7 -> t7
+r8 -> t8
+r9 -> t9
+== full nodes=19 edges=43
+f -> r1 Reactant
+f -> r2 Reactant
+f -> r3 Reactant
+f -> r4 Reactant
+f -> r5 Reactant
+f -> r6 Reactant
+f -> r7 Reactant
+f -> r8 Reactant
+f -> r9 Reactant
+r1 -> t1 Product
+r2 -> t2 Product
+r3 -> t3 Product
+r4 -> t4 Product
+r5 -> t5 Product
+r6 -> t6 Product
+r7 -> t7 Product
+r8 -> t8 Product
+r9 -> t9 Product
+t1 -> r4 Catalyst
+t2 -> r1 Catalyst
+t2 -> r2 Catalyst
+t2 -> r6 Catalyst
+t2 -> r8 Catalyst
+t2 -> r9 Catalyst
+t3 -> r1 Catalyst
+t3 -> r5 Catalyst
+t3 -> r7 Catalyst
+t4 -> r1 Catalyst
+t4 -> r7 Catalyst
+t5 -> r1 Catalyst
+t5 -> r3 Catalyst
+t5 -> r5 Catalyst
+t5 -> r7 Catalyst
+t5 -> r9 Catalyst
+t6 -> r8 Catalyst
+t7 -> r3 Catalyst
+t7 -> r4 Catalyst
+t7 -> r5 Catalyst
+t8 -> r1 Catalyst
+t8 -> r2 Catalyst
+t8 -> r6 Catalyst
+t8 -> r7 Catalyst
+t8 -> r8 Catalyst
+== spontaneous
+
+== minRafGeneratingElement t1
+r1, r5
+== minRafGeneratingElement t2
+r2
+== minRafGeneratingElement t3
+r3, r7
+== minRafGeneratingElement t4
+r4, r7
+== minRafGeneratingElement t5
+r5
+== minRafGeneratingElement t6
+r2, r6
+== minRafGeneratingElement t7
+r5, r7
+== minRafGeneratingElement t8
+r8
+== minRafGeneratingElement t9
+r5, r9

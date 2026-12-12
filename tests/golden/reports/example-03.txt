@@ -1,0 +1,287 @@
+== importance Max RAF
+Food importance: f 100%
+Reaction importance: r_theta 100%, r_x 100%, r'1 8%, r'2 8%, r'3 8%, r1 8%, r2 8%, r3 8%
+== importance Max CAF
+Food importance: 
+Reaction importance: 
+== importance Max Pseudo RAF
+Food importance: f 100%
+Reaction importance: r_theta 100%, r_x 100%, r'1 8%, r'2 8%, r'3 8%, r1 8%, r2 8%, r3 8%
+== stratification
+
+Stratification of reactions and molecules:
+Rank 0 molecules (food set):
+	f
+
+Rank 1 reactions:
+	r_x
+Rank 1 molecules:
+	x
+
+Rank 2 reactions:
+	r'1
+	r'2
+	r'3
+	r1
+	r2
+	r3
+Rank 2 molecules:
+	x'_1
+	x'_2
+	x'_3
+	x_1
+	x_2
+	x_3
+
+Rank 3 reactions:
+	r#'1
+	r#'2
+	r#'3
+	r#1
+	r#2
+	r#3
+Rank 3 molecules:
+	theta_1
+	theta_2
+	theta_3
+
+Rank 4 reactions:
+	r_theta
+Rank 4 molecules:
+	theta
+
+
+Stratification contains 14 reactions, 11 reactants and 11 products
+
+Unused food items: 0
+
+Unmentioned reactions: 0
+== reactionDependency nodes=14 edges=13
+r'1 -> r#'1
+r'2 -> r#'2
+r'3 -> r#'3
+r1 -> r#1
+r2 -> r#2
+r3 -> r#3
+r_x -> r'1
+r_x -> r'2
+r_x -> r'3
+r_x -> r1
+r_x -> r2
+r_x -> r3
+r_x -> r_theta
+== moleculeDependency nodes=11 edges=13
+theta_1 -> theta
+theta_2 -> theta
+theta_3 -> theta
+x -> theta
+x -> theta_1
+x -> theta_2
+x -> theta_3
+x -> x'_1
+x -> x'_2
+x -> x'_3
+x -> x_1
+x -> x_2
+x -> x_3
+== association nodes=14 edges=25
+r#'1 -> r#1
+r#'1 -> r_theta
+r#'2 -> r#2
+r#'2 -> r_theta
+r#'3 -> r#3
+r#'3 -> r_theta
+r#1 -> r#'1
+r#1 -> r_theta
+r#2 -> r#'2
+r#2 -> r_theta
+r#3 -> r#'3
+r#3 -> r_theta
+r'1 -> r#'1
+r'2 -> r#'2
+r'3 -> r#'3
+r1 -> r#1
+r2 -> r#2
+r3 -> r#3
+r_theta -> r_x
+r_x -> r'1
+r_x -> r'2
+r_x -> r'3
+r_x -> r1
+r_x -> r2
+r_x -> r3
+== reactantAssociation nodes=14 edges=18
+r#'1 -> r_theta
+r#'2 -> r_theta
+r#'3 -> r_theta
+r#1 -> r_theta
+r#2 -> r_theta
+r#3 -> r_theta
+r'1 -> r#'1
+r'2 -> r#'2
+r'3 -> r#'3
+r1 -> r#1
+r2 -> r#2
+r3 -> r#3
+r_x -> r'1
+r_x -> r'2
+r_x -> r'3
+r_x -> r1
+r_x -> r2
+r_x -> r3
+== reactionPrecedence nodes=14 edges=12
+r'1 -> r#'1
+r'2 -> r#'2
+r'3 -> r#'3
+r1 -> r#1
+r2 -> r#2
+r3 -> r#3
+r_x -> r'1
+r_x -> r'2
+r_x -> r'3
+r_x -> r1
+r_x -> r2
+r_x -> r3
+== stratification ReactionsOnly nodes=14 edges=15
+r#1 -> r_theta
+r#2 -> r_theta
+r#3 -> r_theta
+r'1 -> r#'1
+r'2 -> r#'2
+r'3 -> r#'3
+r1 -> r#1
+r2 -> r#2
+r3 -> r#3
+r_x -> r'1
+r_x -> r'2
+r_x -> r'3
+r_x -> r1
+r_x -> r2
+r_x -> r3
+== stratification ReactionsRequiredMolecules nodes=25 edges=26
+f -> r_x
+r#1 -> theta_1
+r#2 -> theta_2
+r#3 -> theta_3
+r'1 -> x'_1
+r'2 -> x'_2
+r'3 -> x'_3
+r1 -> x_1
+r2 -> x_2
+r3 -> x_3
+r_x -> x
+theta_1 -> r_theta
+theta_2 -> r_theta
+theta_3 -> r_theta
+x -> r'1
+x -> r'2
+x -> r'3
+x -> r1
+x -> r2
+x -> r3
+x'_1 -> r#'1
+x'_2 -> r#'2
+x'_3 -> r#'3
+x_1 -> r#1
+x_2 -> r#2
+x_3 -> r#3
+== stratification ReactionsAllMolecules nodes=29 edges=30
+f -> r_x
+r#'1 -> theta_1
+r#'2 -> theta_2
+r#'3 -> theta_3
+r#1 -> theta_1
+r#2 -> theta_2
+r#3 -> theta_3
+r'1 -> x'_1
+r'2 -> x'_2
+r'3 -> x'_3
+r1 -> x_1
+r2 -> x_2
+r3 -> x_3
+r_theta -> theta
+r_x -> x
+theta_1 -> r_theta
+theta_2 -> r_theta
+theta_3 -> r_theta
+x -> r'1
+x -> r'2
+x -> r'3
+x -> r1
+x -> r2
+x -> r3
+x'_1 -> r#'1
+x'_2 -> r#'2
+x'_3 -> r#'3
+x_1 -> r#1
+x_2 -> r#2
+x_3 -> r#3
+== full nodes=26 edges=44
+f -> r_x Reactant
+r#'1 -> theta_1 Product
+r#'2 -> theta_2 Product
+r#'3 -> theta_3 Product
+r#1 -> theta_1 Product
+r#2 -> theta_2 Product
+r#3 -> theta_3 Product
+r'1 -> x'_1 Product
+r'2 -> x'_2 Product
+r'3 -> x'_3 Product
+r1 -> x_1 Product
+r2 -> x_2 Product
+r3 -> x_3 Product
+r_theta -> theta Product
+r_x -> x Product
+theta -> r_theta Catalyst
+theta -> r_x Catalyst
+theta_1 -> r#'1 Catalyst
+theta_1 -> r#1 Catalyst
+theta_1 -> r_theta Reactant
+theta_2 -> r#'2 Catalyst
+theta_2 -> r#2 Catalyst
+theta_2 -> r_theta Reactant
+theta_3 -> r#'3 Catalyst
+theta_3 -> r#3 Catalyst
+theta_3 -> r_theta Reactant
+x -> r'1 Reactant
+x -> r'2 Reactant
+x -> r'3 Reactant
+x -> r1 Reactant
+x -> r2 Reactant
+x -> r3 Reactant
+x'_1 -> r#'1 Reactant
+x'_1 -> r'1 Catalyst
+x'_2 -> r#'2 Reactant
+x'_2 -> r'2 Catalyst
+x'_3 -> r#'3 Reactant
+x'_3 -> r'3 Catalyst
+x_1 -> r#1 Reactant
+x_1 -> r1 Catalyst
+x_2 -> r#2 Reactant
+x_2 -> r2 Catalyst
+x_3 -> r#3 Reactant
+x_3 -> r3 Catalyst
+== spontaneous
+r'1, r'2, r'3, r1, r2, r3, r_theta, r_x
+== minRafGeneratingElement theta
+r#'1, r#2, r#3, r'1, r2, r3, r_theta, r_x
+== minRafGeneratingElement theta_1
+r#'1, r#2, r#3, r'1, r2, r3, r_theta, r_x
+== minRafGeneratingElement theta_2
+r#'1, r#2, r#3, r'1, r2, r3, r_theta, r_x
+== minRafGeneratingElement theta_3
+r#'1, r#2, r#3, r'1, r2, r3, r_theta, r_x
+== minRafGeneratingElement x
+r#'1, r#2, r#3, r'1, r2, r3, r_theta, r_x
+== minRafGeneratingElement x'_1
+r#'1, r#2, r#3, r'1, r2, r3, r_theta, r_x
+== minRafGeneratingElement x'_2
+r#'1, r'1, r'2, r3, r_x, r#'2, r#3, r_theta
+== minRafGeneratingElement x'_3
+r#'1, r'1, r'3, r_theta, r#2, r#'3, r2, r_x
+== minRafGeneratingElement x_1
+r#3, r1, r2, r_theta, r_x, r#1, r3, r#2
+== minRafGeneratingElement x_2
+r#'1, r#2, r#3, r'1, r2, r3, r_theta, r_x
+== minRafGeneratingElement x_3
+r#'1, r#2, r#3, r'1, r2, r3, r_theta, r_x

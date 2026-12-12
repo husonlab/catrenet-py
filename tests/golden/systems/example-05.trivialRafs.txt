@@ -1,0 +1,6 @@
+Food: f1, f2
+
+r14 : f1 + f2 [AA,AC,AG,AU] -> AU
+r23 : f1 + f2 [CA,CC,CG,CU] -> CG
+r32 : f1 + f2 [GA,GC,GG,GU] -> GC
+r41 : f1 + f2 [UA,UC,UG,UU] -> UA

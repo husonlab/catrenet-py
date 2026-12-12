@@ -1,0 +1,35 @@
+# Polymer model a=3 k=1 n=3 m=1 r=1:
+
+Food: a, b, c
+
+r002 : a + b [aa,aba] <-> ab
+r003 : a + c [bcb] <-> ac
+r005 : a + aa [ca] <-> aaa
+r006 : a + ab [bba] <-> aab
+r010 : a + ba [ba] <-> aba
+r011 : a + ab [abb] <-> aba
+r013 : ab + b [cba] <-> abb
+r014 : a + bc [aaa,cbb] <-> abc
+r015 : ab + c [aac] <-> abc
+r017 : a + ac [baa] <-> aca
+r018 : a + cb [ca] <-> acb
+r020 : a + cc [ba] <-> acc
+r022 : a + b [bac] <-> ba
+r025 : aa + b [cca] <-> baa
+r031 : b + ba [cbc] <-> bba
+r032 : a + bb [cbc] <-> bba
+r033 : b + bb [cb,cca] <-> bbb
+r035 : b + bc [cab] <-> bbc
+r036 : bb + c [cab] <-> bbc
+r043 : a + c [ab,bac] <-> ca
+r045 : c [caa,cba] <-> cc
+r046 : aa + c [ccb] <-> caa
+r047 : a + ca [c] <-> caa
+r055 : b + cb [ba] <-> cbb
+r056 : bc + c [acb] <-> cbc
+r057 : c + cb [baa] <-> cbc
+r061 : b + cc [b] <-> ccb
+r062 : c + cc [acc,cba] <-> ccc
+r063 : c + cc [ac,bcc] <-> ccc
+
+#EOF

@@ -1,0 +1,4 @@
+Food: f1, f2
+
+r23 : f1 + f2 [CA,CC,CG,CU] -> CG
+

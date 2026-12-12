@@ -1,0 +1,11 @@
+Food: f
+
+r0 : f [f] -> p
+rB1 : p [f] {a} -> b
+
+Food: f
+
+r0 : f [f] -> p
+rA1 : p [f] {b} -> a
+rA2 : a [f] -> c
+
