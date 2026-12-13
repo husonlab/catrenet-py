@@ -44,8 +44,17 @@ For maintainers. The package is built with [hatchling](https://hatch.pypa.io). I
    pip install --index-url https://test.pypi.org/simple/ catrenet
    ```
 
-5. Create a release on GitHub with the tag `vX.Y.Z`, and the release notes as its text. Publishing the release
-   runs the workflow `publish`, which builds the distributions, tests the wheel, and uploads to PyPI.
+5. Run the release script:
+
+   ```bash
+   scripts/release.sh X.Y.Z
+   ```
+
+   It checks that the release notes exist, that the version file is set to this version, that the tests have
+   passed and that there is no such release yet. It then shows what it will do, asks for confirmation, creates
+   the tag `vX.Y.Z` and publishes a release on GitHub with the release notes as its text. Publishing the release
+   runs the workflow `publish`, which builds the distributions, tests the wheel, and uploads to PyPI. With
+   `DRY_RUN=1` in front, the script only checks.
 
 A version can be uploaded to PyPI only once. If something is wrong with a release, publish the next version.
 
